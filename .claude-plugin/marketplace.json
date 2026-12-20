@@ -1,0 +1,6 @@
+{
+  "name": "beehive",
+  "description": "Claude Code mods for AI Builders Beehive members.",
+  "owner": { "name": "Sondra Verva, Amplif-AI Your Business, LLC" },
+  "plugins": [{ "name": "bizzy-bar", "source": "./" }]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "bizzy-bar",
+  "version": "0.1.0",
+  "description": "The Bizzy Bar: a slim band above the prompt with Bizzy the bee. How much of your 7-day and 5-hour usage is left, when each resets, whether the chat is WARM or COLD, and a /session-handoff note from 200K tokens. Based on the RoboNuggets ribbon by Jay E (MIT).",
+  "author": { "name": "Sondra Verva, Amplif-AI Your Business, LLC" },
+  "license": "MIT",
+  "keywords": ["usage", "rate-limit", "prompt-cache", "handoff", "beehive", "mod"],
+  "types": "./types/index.d.ts"
+}
