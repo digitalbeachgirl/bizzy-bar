@@ -13,10 +13,10 @@ It costs nothing to run: it only reads the numbers Claude Code already has and d
 
 ## Install
 
-You need no Git and no GitHub account. In the Claude app, click **Code** at the top, not Chat. Start a new chat, paste this and send it:
+You do not need to sign up for anything. In the Claude app, click **Code** at the top, not Chat. Start a new chat, paste this and send it:
 
 ```
-Install the Bizzy Bar mod for me. Do not use Git.
+Install the Bizzy Bar mod for me.
 Step 1: download https://github.com/digitalbeachgirl/bizzy-bar/archive/HEAD.zip and unzip it.
 Put the files in a folder named bizzy-bar in my home folder,
 so the .claude-plugin folder is directly inside bizzy-bar.
@@ -26,6 +26,8 @@ If the claude command is not found,
 use the program at the path in the CLAUDE_CODE_EXECPATH environment variable.
 If you cannot run these steps on my real computer,
 make me one install file I can double-click that does all the steps for me.
+Keep the file simple: plain commands only, no script hidden inside another script.
+(Windows: one .cmd file. Mac: one .command file.)
 The file must find Claude Code by itself. If the claude command is not found,
 it must search for the copy inside the Claude desktop app, in a folder named claude-code
 (Windows: anywhere under AppData. Mac: under Library/Application Support/Claude).
@@ -37,7 +39,7 @@ Did Claude make you an install file? That is normal on some computers. Double-cl
 
 Then open a new chat. Bizzy Bar shows above your message box.
 
-If you have Git, this one line in a terminal also works:
+Do you use a terminal? This one line also works:
 
 ```
 claude plugin install bizzy-bar --marketplace digitalbeachgirl/bizzy-bar
